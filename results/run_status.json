@@ -1,0 +1,31 @@
+{
+  "mshv": "2A202603998",
+  "status": {
+    "CP1": "ok",
+    "CP2": "ok",
+    "CP3": "ok",
+    "CP4": "ok",
+    "CP5": "ok"
+  },
+  "starter_sha256": {
+    "__init__.py": "5f6f15a56484425873391c3f7de85938afeb3780d39c3e1d141576f53a11ff21",
+    "diagnosis.py": "5ba7fce2d1e6094f1f27a91dc3d710837994cb7cf6332a27804158c4bdef99d7",
+    "open_vs_closed.py": "470fb99d74a60529632631c247d3d4b44855f0f6058883a4a73a7917e5ad15ac",
+    "release_gate.py": "7b60a36e49e05678f5cb875ef5c94b250426c57e71e8cc6883660b1baea5b0d5",
+    "replay.py": "56d4b386856c3d4fee29709103c75889fa823440aef71b1c5142a67ee1c058eb",
+    "scenarios.py": "47aea5b7b36a69eab07228cdc3b6ed92588b3d1e1a212cf3d34682ba1e6aa176"
+  },
+  "data": "data\\my_data",
+  "evidence_sha256": {
+    "cp1_replay.json": "53f16e019aa9e5004a4bc38c95efb379c31fdb624542a13f93d1c77b4a8d5fad",
+    "cp2_open_vs_closed.json": "a8fe96f3616fe20b09e8b28d3931738bd09f850143b2c17b869b6d61ed1aca4f",
+    "cp3_scenarios.json": "fbfeb728844ba9554f20f4eac77251e7a1ca6a96eb9db3ba4bcd7df19618d167",
+    "cp4_diagnosis.json": "9a7884f748555439f247a1d5674287119c516fc1e7147e4b59c81099b41662a2",
+    "cp5_release_gate.json": "a6160882ff3cae46f7691b9db9163155c7db8ab37f631f9d0513589ef7ae0b97",
+    "release_sheet.json": "ab726e51cd9157a49f910e6d7dfdc648e9b20bdb6ef42ff9cf352e50879b8eb7",
+    "fig_cp2_open_vs_closed.png": "b5b473da973a66fea1bd90df95063e02e337f7cbf46c1124792ed6d57329a641",
+    "fig_cp3_cutin_grid.png": "818cd225a3d9e1640e495f2ab41860d1a29287f777c35e6e5fffaa01c63ebbc0",
+    "fig_cp4_oracle_latency.png": "4b04e2d9733286d65c8ee8cfc63d9fd7454679670f7c2674bc1e6809ee919a45",
+    "fig_cp5_release_gate.png": "7ba69f1547414dda8de76dddb9441ca9803fa81b4031fcd11337a41c00eaecbf"
+  }
+}
